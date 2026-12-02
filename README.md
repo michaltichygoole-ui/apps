@@ -13,8 +13,7 @@ Apps:
 - PixelAmp
 - Atmos
 
-OpenRadar closed-test link:
-https://play.google.com/apps/testing/cz.michaltichy.openradar
+The Czech and English home pages collect internal testing requests for all four apps. The form opens a prefilled email to the developer. Add the requested Google account to the corresponding internal test in Play Console before the tester uses the Google Play link.
 
 Each app has a product page and privacy page.
 Old OpenRadar paths are retained as redirects.
